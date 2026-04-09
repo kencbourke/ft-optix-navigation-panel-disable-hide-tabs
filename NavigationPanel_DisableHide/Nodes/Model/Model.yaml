@@ -1,0 +1,11 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: TabEnabled
+  Id: g=955cdb8272049fd5346c5d7a2f79cd44
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: TabVisible
+  Id: g=07d8675a6b9c4731c801c48fcc6f58e8
+  Type: BaseDataVariableType
+  DataType: Boolean

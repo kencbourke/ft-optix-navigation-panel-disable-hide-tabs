@@ -1,0 +1,12 @@
+G:\My Drive\Work\Ken Bourke\Optix\NavigationPanel_DisableHide\ProjectFiles\NetSolution\bin\NavigationPanel_DisableHide.deps.json
+G:\My Drive\Work\Ken Bourke\Optix\NavigationPanel_DisableHide\ProjectFiles\NetSolution\bin\NavigationPanel_DisableHide.dll
+G:\My Drive\Work\Ken Bourke\Optix\NavigationPanel_DisableHide\ProjectFiles\NetSolution\bin\NavigationPanel_DisableHide.pdb
+G:\My Drive\Work\Ken Bourke\Optix\NavigationPanel_DisableHide\ProjectFiles\NetSolution\obj\Debug\NavigationPanel_DisableHide.csproj.AssemblyReference.cache
+G:\My Drive\Work\Ken Bourke\Optix\NavigationPanel_DisableHide\ProjectFiles\NetSolution\obj\Debug\NavigationPanel_DisableHide.GeneratedMSBuildEditorConfig.editorconfig
+G:\My Drive\Work\Ken Bourke\Optix\NavigationPanel_DisableHide\ProjectFiles\NetSolution\obj\Debug\NavigationPanel_DisableHide.AssemblyInfoInputs.cache
+G:\My Drive\Work\Ken Bourke\Optix\NavigationPanel_DisableHide\ProjectFiles\NetSolution\obj\Debug\NavigationPanel_DisableHide.AssemblyInfo.cs
+G:\My Drive\Work\Ken Bourke\Optix\NavigationPanel_DisableHide\ProjectFiles\NetSolution\obj\Debug\NavigationPanel_DisableHide.csproj.CoreCompileInputs.cache
+G:\My Drive\Work\Ken Bourke\Optix\NavigationPanel_DisableHide\ProjectFiles\NetSolution\obj\Debug\NavigationPanel_DisableHide.dll
+G:\My Drive\Work\Ken Bourke\Optix\NavigationPanel_DisableHide\ProjectFiles\NetSolution\obj\Debug\refint\NavigationPanel_DisableHide.dll
+G:\My Drive\Work\Ken Bourke\Optix\NavigationPanel_DisableHide\ProjectFiles\NetSolution\obj\Debug\NavigationPanel_DisableHide.pdb
+G:\My Drive\Work\Ken Bourke\Optix\NavigationPanel_DisableHide\ProjectFiles\NetSolution\obj\Debug\ref\NavigationPanel_DisableHide.dll
